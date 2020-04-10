@@ -1,0 +1,1 @@
+Ao developer se conectar ao socket, tanto o id do socket como o id na base de dados serão salvos no backend
