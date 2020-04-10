@@ -1,0 +1,2 @@
+Assim que um cliente do socket se conectar, ele emitirá um evento que informa a api qual é o seu *id no banco de dados.
+
