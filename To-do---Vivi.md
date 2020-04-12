@@ -38,4 +38,4 @@
 - [ ] Edição de informações de perfil
 - [ ] Logout 
 - [ ] Exclusão de conta
-- [ ] Navegação entre páginas através do header
+- [x] Navegação entre páginas através do header
