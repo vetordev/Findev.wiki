@@ -1,6 +1,7 @@
 
 ## Design
-- [ ] Correção de design
+- [ ] Card de detalhes do projeto
+- [ ] Card de edição de informações da agência
 
 ## Web
 ### Telas
