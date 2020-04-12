@@ -17,7 +17,7 @@
 
 ### Componentes
 - [ ] Estruturação de header
-- [ ] Header responsivo
+- [x] Header responsivo
 - [ ] Dark theme
 #### Cards
 - [ ] Perfil do desenvolvedor
