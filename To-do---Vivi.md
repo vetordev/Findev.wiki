@@ -20,6 +20,7 @@
 - [x] Estruturação de header
 - [ ] Header responsivo
 - [ ] Dark theme
+- [ ] GitHb link
 #### Cards
 - [ ] Perfil do desenvolvedor
 - [ ] Exclusão de conta 
