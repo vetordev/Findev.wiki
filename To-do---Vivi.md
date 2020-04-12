@@ -16,7 +16,8 @@
 - [ ] Ajustes de responsividade tela de Pesquisa
 
 ### Componentes
-- [ ] Criação de header
+- [ ] Estruturação de header
+- [ ] Header responsivo
 - [ ] Dark theme
 #### Cards
 - [ ] Perfil do desenvolvedor
