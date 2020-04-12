@@ -26,3 +26,15 @@
 - [ ] Solicitação de desenvolvedor aceita
 - [ ] Mais detalhes sobre projetos de outras agências
  
+### Features
+- [ ] Conexão com a API
+- [ ] Listagem de projetos
+- [ ] Login de Agência
+- [ ] Inserção de novo projeto
+- [ ] Edição de projeto
+- [ ] Exclusão de projeto
+- [ ] Busca por novos desenvolvedores
+- [ ] Envio de solicitação para desenvolvedores de outras agências
+- [ ] Edição de informações de perfil
+- [ ] Logout 
+- [ ] Exclusão de conta
