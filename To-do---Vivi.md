@@ -6,8 +6,8 @@
 ### Telas
 - [x] Estruturação tela de Login
 - [x] Ajustes de responsividade tela de Login
-- [ ] Estruturação tela de Projetos
-- [ ] Ajustes de responsividade tela de Projetos
+- [x] Estruturação tela de Projetos
+- [x] Ajustes de responsividade tela de Projetos
 - [ ] Estruturação tela de Solicitações
 - [ ] Ajustes de responsividade tela de Solicitações
 - [ ] Estruturação tela de Profile
@@ -16,8 +16,8 @@
 - [ ] Ajustes de responsividade tela de Pesquisa
 
 ### Componentes
-- [ ] Estruturação de header
-- [x] Header responsivo
+- [x] Estruturação de header
+- [ ] Header responsivo
 - [ ] Dark theme
 #### Cards
 - [ ] Perfil do desenvolvedor
