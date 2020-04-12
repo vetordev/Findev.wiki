@@ -1,0 +1,28 @@
+
+## Design
+- [ ] Correção de design
+
+## Web
+### Telas
+- [x] Estruturação tela de Login
+- [x] Ajustes de responsividade tela de Login
+- [ ] Estruturação tela de Projetos
+- [ ] Ajustes de responsividade tela de Projetos
+- [ ] Estruturação tela de Solicitações
+- [ ] Ajustes de responsividade tela de Solicitações
+- [ ] Estruturação tela de Profile
+- [ ] Ajustes de responsividade tela de Profile
+- [ ] Estruturação tela de Pesquisa
+- [ ] Ajustes de responsividade tela de Pesquisa
+
+### Componentes
+- [ ] Criação de header
+- [ ] Dark theme
+#### Cards
+- [ ] Perfil do desenvolvedor
+- [ ] Exclusão de conta 
+- [ ] Exclusão de projeto
+- [ ] Adição e edição de projeto
+- [ ] Solicitação de desenvolvedor aceita
+- [ ] Mais detalhes sobre projetos de outras agências
+ 
