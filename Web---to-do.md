@@ -1,0 +1,4 @@
+- [x] Estruturação tela de Login
+- [x] Ajustes de responsividade tela de Login
+- [ ] Criação de header
+- [ ] 
