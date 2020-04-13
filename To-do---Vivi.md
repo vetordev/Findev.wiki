@@ -18,7 +18,7 @@
 
 ### Componentes
 - [x] Estruturação de header
-- [ ] Header responsivo
+- [x] Header responsivo
 - [ ] Dark theme (?)
 - [x] GitHubLink
 - [x] StyledLink
