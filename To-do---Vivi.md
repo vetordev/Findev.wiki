@@ -11,7 +11,7 @@
 - [x] Ajustes de responsividade tela de Projetos
 - [ ] Estruturação tela de Solicitações
 - [ ] Ajustes de responsividade tela de Solicitações
-- [ ] Estruturação tela de Profile
+- [x] Estruturação tela de Profile
 - [ ] Ajustes de responsividade tela de Profile
 - [ ] Estruturação tela de Pesquisa
 - [ ] Ajustes de responsividade tela de Pesquisa
