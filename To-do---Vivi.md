@@ -22,6 +22,8 @@
 - [ ] Dark theme (?)
 - [x] GitHubLink
 - [x] StyledLink
+- [x] Content
+- [x] SolicitationCard
 #### Cards
 - [ ] Perfil do desenvolvedor
 - [ ] Exclusão de conta 
