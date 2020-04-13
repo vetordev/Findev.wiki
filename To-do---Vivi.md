@@ -9,8 +9,8 @@
 - [x] Ajustes de responsividade tela de Login
 - [x] Estruturação tela de Projetos
 - [x] Ajustes de responsividade tela de Projetos
-- [ ] Estruturação tela de Solicitações
-- [ ] Ajustes de responsividade tela de Solicitações
+- [x] Estruturação tela de Solicitações
+- [x] Ajustes de responsividade tela de Solicitações
 - [x] Estruturação tela de Profile
 - [x] Ajustes de responsividade tela de Profile
 - [x] Estruturação tela de Pesquisa
