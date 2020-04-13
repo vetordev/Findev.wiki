@@ -45,3 +45,6 @@
 - [x] Navegação entre páginas através do header
 - [ ] Mensagem de registro inexistente
 - [ ] Validação de campos de entrada
+
+### Animações
+- [ ] Zoom no card ao passar mouse por cima (Projects Screen) 
