@@ -47,4 +47,4 @@
 - [ ] Validação de campos de entrada
 
 ### Animações
-- [ ] Zoom no card ao passar mouse por cima (Projects Screen) 
+- [x] Zoom no card ao passar mouse por cima (Projects Screen) 
