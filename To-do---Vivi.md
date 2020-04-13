@@ -13,8 +13,8 @@
 - [ ] Ajustes de responsividade tela de Solicitações
 - [x] Estruturação tela de Profile
 - [x] Ajustes de responsividade tela de Profile
-- [ ] Estruturação tela de Pesquisa
-- [ ] Ajustes de responsividade tela de Pesquisa
+- [x] Estruturação tela de Pesquisa
+- [x] Ajustes de responsividade tela de Pesquisa
 
 ### Componentes
 - [x] Estruturação de header
