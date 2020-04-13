@@ -19,8 +19,9 @@
 ### Componentes
 - [x] Estruturação de header
 - [ ] Header responsivo
-- [ ] Dark theme
-- [ ] GitHb link
+- [ ] Dark theme (?)
+- [x] GitHubLink
+- [x] StyledLink
 #### Cards
 - [ ] Perfil do desenvolvedor
 - [ ] Exclusão de conta 
