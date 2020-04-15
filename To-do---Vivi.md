@@ -25,9 +25,9 @@
 - [x] Content
 - [x] SolicitationCard
 #### Cards
-- [ ] Perfil do desenvolvedor
-- [ ] Exclusão de conta 
-- [ ] Exclusão de projeto
+- [x] Perfil do desenvolvedor
+- [x] Exclusão de conta 
+- [x] Exclusão de projeto
 - [ ] Adição e edição de projeto
 - [ ] Solicitação de desenvolvedor aceita
 - [ ] Mais detalhes sobre projetos de outras agências
